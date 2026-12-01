@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce los equipos y personajes relacionados con Avengers: Doomsday.">
+    <title>Equipos y personajes | Avengers: Doomsday</title>
+    <link rel="icon" type="image/svg+xml" href="../img/simbolo-doomsday.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+    <!-- El menú usa rutas ../ para conectar esta carpeta con la página principal. -->
+    <header class="barra-superior" id="top">
+        <a class="marca" href="../index.html" aria-label="Avengers: Doomsday, inicio">
+            <img src="../img/simbolo-doomsday.svg" alt="">
+            <span>DOOMSDAY</span>
+        </a>
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul class="menu">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../index.html#pelicula">Sinopsis</a></li>
+                <li><a href="equipo.html" aria-current="page">Personajes</a></li>
+                <li><a href="../index.html#video">Video</a></li>
+                <li><a href="merch.html">Merch</a></li>
+                <li><a href="comunidad.html">Comunidad</a></li>
+                <li><a href="referencias.html">Fuentes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+        <!-- La introducción presenta el enfoque de la página interna. -->
+        <section class="encabezado encabezado-interno" aria-labelledby="titulo-principal">
+            <p class="sobrelinea">ARCHIVO DE PERSONAJES</p>
+            <h1 id="titulo-principal">Alianzas frente al fin del mundo</h1>
+            <p>Equipos con historias distintas podrían compartir un mismo campo de batalla.</p>
+        </section>
+
+        <!-- Un único banner visual presenta la página de equipos. -->
+        <figure class="banner-personajes">
+            <img src="../img/personajes.jpg" alt="Banner panorámico con Doctor Doom y varios personajes de Avengers, X-Men y los 4 Fantásticos">
+        </figure>
+
+        <!-- Las tarjetas resumen los equipos y enlazan de vuelta a las secciones del inicio. -->
+        <section class="seccion-personajes" id="equipos" aria-labelledby="titulo-equipos">
+            <div class="titulo-seccion">
+                <p class="sobrelinea">FUERZAS EN JUEGO</p>
+                <h2 id="titulo-equipos">Equipos del universo Marvel</h2>
+            </div>
+            <div class="columnas">
+                <article class="tarjeta tarjeta-equipo">
+                    <h3>Los Vengadores</h3>
+                    <p>Héroes que unen sus capacidades cuando una amenaza supera las posibilidades individuales.</p>
+                </article>
+                <article class="tarjeta tarjeta-equipo">
+                    <h3>Los X-Men</h3>
+                    <p>Mutantes con habilidades únicas que buscan proteger un mundo que no siempre los comprende.</p>
+                </article>
+                <article class="tarjeta tarjeta-equipo">
+                    <h3>Los 4 Fantásticos</h3>
+                    <p>Una familia de exploradores que combina ciencia, ingenio y trabajo en equipo.</p>
+                </article>
+                <article class="tarjeta tarjeta-equipo">
+                    <h3>Thunderbolts</h3>
+                    <p>Un grupo de antihéroes cuyas motivaciones y decisiones añaden tensión a cualquier alianza.</p>
+                </article>
+            </div>
+        </section>
+
+    <!-- El pie mantiene la autoría visible también en la página interna. -->
+    <footer class="pie">
+        <p><span>Avengers: Doomsday</span> <small>By: Luis David Quintana Wrsua</small></p>
+    </footer>
+    <a class="volver-arriba" href="#top" aria-label="Volver al inicio de la página"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+</body>
+</html>
