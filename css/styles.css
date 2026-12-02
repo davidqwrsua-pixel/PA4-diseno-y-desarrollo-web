@@ -973,3 +973,285 @@ main:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* ==========================================
+   PA4 - INTEGRACION CON BOOTSTRAP 5.3
+   ========================================== */
+
+/* Contenedor de tarjetas */
+#personajes .container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+}
+
+/* Grid de Bootstrap */
+#personajes .row {
+    margin-top: 10px;
+}
+
+/* Adaptación de las Cards */
+#personajes .tarjeta {
+    display: flex;
+    flex-direction: column;
+    flex: initial;
+    min-width: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid rgba(155, 207, 67, 0.3);
+    border-radius: 8px;
+    background-color: var(--color-panel);
+    color: var(--color-texto);
+}
+
+#personajes .tarjeta .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+}
+
+#personajes .tarjeta h3 {
+    color: var(--color-texto);
+}
+
+#personajes .tarjeta p {
+    color: var(--color-secundario);
+}
+
+/* Botones Bootstrap */
+#personajes .btn {
+    margin-top: auto;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    transition: transform 180ms ease, filter 180ms ease;
+}
+
+#personajes .btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.15);
+}
+
+#personajes .btn-primary {
+    border-color: var(--color-acento);
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+}
+
+#personajes .btn-outline-warning {
+    border-color: var(--color-acento);
+    color: var(--color-acento);
+}
+
+#personajes .btn-outline-warning:hover {
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+}
+
+#personajes .btn-outline-light {
+    border-color: var(--color-secundario);
+    color: var(--color-texto);
+}
+
+#personajes .btn-outline-light:hover {
+    background-color: var(--color-texto);
+    color: var(--color-fondo);
+}
+
+/* Slider bxSlider */
+.slider-doomsday {
+    margin-bottom: 25px;
+}
+
+.slider-doomsday > div {
+    padding: 20px;
+    background-color: var(--color-panel);
+    color: var(--color-texto);
+}
+
+.slider-doomsday h3 {
+    color: var(--color-acento);
+}
+
+.bx-wrapper {
+    border: 1px solid rgba(155, 207, 67, 0.3);
+    border-radius: 8px;
+    background: var(--color-panel);
+    box-shadow: none;
+}
+
+.bx-wrapper .bx-pager-link.active,
+.bx-wrapper .bx-pager-link:hover {
+    background-color: var(--color-acento);
+}
+
+/* Compatibilidad móvil */
+@media (max-width: 767px) {
+    #personajes .tarjeta {
+        width: 100%;
+    }
+
+    .slider-doomsday > div {
+        padding: 15px;
+    }
+}
+
+
+/* Botones de las tarjetas del inicio */
+.seccion-personajes .tarjeta a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 20px;
+    background: #c9a227;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #c9a227;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.seccion-personajes .tarjeta a:hover {
+    background: transparent;
+    color: #c9a227;
+    transform: translateY(-3px);
+}
+
+
+/* Botones del slider de paginas oficiales */
+.enlace-slider {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 22px;
+    background: #c9a227;
+    color: #111 !important;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #c9a227;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.enlace-slider:hover {
+    background: transparent;
+    color: #c9a227 !important;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   COMUNIDAD - ESTILO AVENGERS DOOMSDAY
+   ========================================= */
+
+/* Seccion de actividades */
+.actividades-comunidad {
+    position: relative;
+    padding: 45px 25px;
+    margin-top: 35px !important;
+    margin-bottom: 45px !important;
+    background: linear-gradient(145deg, #101b19, #080d0c);
+    border: 1px solid rgba(201, 162, 39, 0.35);
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* Titulo de actividades */
+.actividades-comunidad h2 {
+    color: #d9b64c;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 35px !important;
+}
+
+/* Tarjetas */
+.actividades-comunidad .card {
+    background: linear-gradient(160deg, #172521, #0b1110);
+    color: #e6e6e6;
+    border: 1px solid rgba(201, 162, 39, 0.45);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.actividades-comunidad .card:hover {
+    transform: translateY(-7px);
+    border-color: #d9b64c;
+}
+
+/* Fotografias */
+.actividades-comunidad .card-img-top {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-bottom: 2px solid #b89635;
+}
+
+/* Textos de tarjetas */
+.actividades-comunidad .card-body {
+    padding: 22px;
+}
+
+.actividades-comunidad .card-title {
+    color: #d9b64c;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.actividades-comunidad .card-text {
+    color: #c6ceca;
+    line-height: 1.7;
+}
+
+/* Botones dorados */
+.actividades-comunidad .btn-primary,
+.actividades-comunidad .btn-outline-warning,
+.actividades-comunidad .btn-outline-dark {
+    background: #b89635;
+    border: 1px solid #d9b64c;
+    color: #101411 !important;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 10px 16px;
+    transition: 0.3s ease;
+}
+
+.actividades-comunidad .btn-primary:hover,
+.actividades-comunidad .btn-outline-warning:hover,
+.actividades-comunidad .btn-outline-dark:hover {
+    background: transparent;
+    color: #e0bd55 !important;
+    border-color: #e0bd55;
+    transform: translateY(-2px);
+}
+
+/* Grupo de botones */
+.actividades-comunidad .btn-group {
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.actividades-comunidad .btn-group .btn {
+    border-radius: 6px !important;
+}
+
+/* Boton deshabilitado */
+.actividades-comunidad .btn:disabled {
+    background: #343c38;
+    border-color: #59645d;
+    color: #aeb8b1 !important;
+    opacity: 0.7;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 576px) {
+    .actividades-comunidad {
+        padding: 25px 15px;
+    }
+
+    .actividades-comunidad .card-img-top {
+        height: 190px;
+    }
+}
