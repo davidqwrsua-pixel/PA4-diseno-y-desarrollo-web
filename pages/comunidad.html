@@ -28,22 +28,28 @@
     <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
     <!-- Navegación principal -->
-    <header class="barra-superior" id="top">
+    <header class="barra-superior navbar navbar-expand-lg px-3 px-lg-4" id="top">
 
         <a class="marca" href="../index.html" aria-label="Avengers: Doomsday, inicio">
             <img src="../img/simbolo-doomsday.svg" alt="">
             <span>DOOMSDAY</span>
         </a>
 
-        <nav class="navegacion" aria-label="Navegación principal">
-            <ul class="menu">
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="../index.html#pelicula">Sinopsis</a></li>
-                <li><a href="equipo.html">Personajes</a></li>
-                <li><a href="../index.html#video">Video</a></li>
-                <li><a href="merch.html">Merch</a></li>
-                <li><a href="comunidad.html" aria-current="page">Comunidad</a></li>
-                <li><a href="referencias.html">Fuentes</a></li>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                aria-expanded="false" aria-label="Mostrar navegación">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <nav class="navegacion collapse navbar-collapse" id="menuPrincipal" aria-label="Navegación principal">
+            <ul class="menu navbar-nav ms-lg-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="../index.html#pelicula">Sinopsis</a></li>
+                <li class="nav-item"><a class="nav-link" href="equipo.html">Personajes</a></li>
+                <li class="nav-item"><a class="nav-link" href="../index.html#video">Video</a></li>
+                <li class="nav-item"><a class="nav-link" href="merch.html">Merch</a></li>
+                <li class="nav-item"><a class="nav-link" href="comunidad.html" aria-current="page">Comunidad</a></li>
+                <li class="nav-item"><a class="nav-link" href="referencias.html">Fuentes</a></li>
             </ul>
         </nav>
 

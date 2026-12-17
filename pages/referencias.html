@@ -9,26 +9,32 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
     <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
     <!-- El menú conserva las rutas relativas porque esta página está en pages/. -->
-    <header class="barra-superior" id="top">
+    <header class="barra-superior navbar navbar-expand-lg px-3 px-lg-4" id="top">
         <a class="marca" href="../index.html" aria-label="Avengers: Doomsday, inicio">
             <img src="../img/simbolo-doomsday.svg" alt="">
             <span>DOOMSDAY</span>
         </a>
-        <nav class="navegacion" aria-label="Navegación principal">
-            <ul class="menu">
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="../index.html#pelicula">Sinopsis</a></li>
-                <li><a href="equipo.html">Personajes</a></li>
-                <li><a href="../index.html#video">Video</a></li>
-                <li><a href="merch.html">Merch</a></li>
-                <li><a href="comunidad.html">Comunidad</a></li>
-                <li><a href="referencias.html" aria-current="page">Fuentes</a></li>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                aria-expanded="false" aria-label="Mostrar navegación">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <nav class="navegacion collapse navbar-collapse" id="menuPrincipal" aria-label="Navegación principal">
+            <ul class="menu navbar-nav ms-lg-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="../index.html#pelicula">Sinopsis</a></li>
+                <li class="nav-item"><a class="nav-link" href="equipo.html">Personajes</a></li>
+                <li class="nav-item"><a class="nav-link" href="../index.html#video">Video</a></li>
+                <li class="nav-item"><a class="nav-link" href="merch.html">Merch</a></li>
+                <li class="nav-item"><a class="nav-link" href="comunidad.html">Comunidad</a></li>
+                <li class="nav-item"><a class="nav-link" href="referencias.html" aria-current="page">Fuentes</a></li>
             </ul>
         </nav>
     </header>
@@ -59,5 +65,6 @@
     <p><span>Avengers: Doomsday</span> <small>By: Luis David Quintana Wrsua and Jeanpierre Alexander Poma Davila</small></p>
 </footer>
     <a class="volver-arriba" href="#top" aria-label="Volver al inicio de la página"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
