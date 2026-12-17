@@ -21,7 +21,7 @@ $(document).ready(function() {
                 Swal.fire({
                     icon: 'success',
                     title: 'Registro completado',
-                    text: 'Tu interés fue registrado correctamente.',
+                    text: 'Formulario validado correctamente. Esta demostración no almacena datos.',
                     confirmButtonText: 'Aceptar'
                 });
 
