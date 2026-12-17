@@ -1263,3 +1263,72 @@ main:focus-visible {
         height: 190px;
     }
 }
+
+
+/* Evaluación integral: la cuadrícula Bootstrap controla la distribución;
+   el CSS propio conserva los colores, bordes y proporciones del proyecto. */
+.sobre-pelicula.container-fluid {
+    display: block;
+}
+.sobre-pelicula .texto-pelicula {
+    flex: 0 0 auto;
+}
+#personajes .tarjeta.card .card-body {
+    height: 100%;
+}
+#personajes .tarjeta.card .card-body a {
+    margin-top: auto;
+}
+#personajes .tarjeta.card .card-body p {
+    margin-bottom: 15px;
+}
+.productos-merch.row {
+    display: flex;
+    gap: 0;
+}
+.producto-merch.card {
+    color: var(--color-texto);
+}
+.categoria-merch-individual .productos-merch.row {
+    max-width: 420px;
+}
+.referencias .referencia {
+    margin: 0;
+}
+.pie .credito-fondo {
+    margin-top: 8px;
+}
+/* El menú colapsado conserva marca y botón en la misma fila. */
+@media (max-width: 991.98px) {
+    .barra-superior.navbar {
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .barra-superior .navbar-collapse {
+        flex-basis: 100%;
+    }
+    .barra-superior .menu {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+/* Acordeón con la paleta del sitio. */
+.preguntas-fans {
+    border: 1px solid rgba(155, 207, 67, 0.3);
+    border-radius: 8px;
+    background: var(--color-panel);
+}
+.preguntas-fans .accordion {
+    --bs-accordion-bg: var(--color-fondo);
+    --bs-accordion-color: var(--color-texto);
+    --bs-accordion-border-color: rgba(155, 207, 67, 0.3);
+    --bs-accordion-btn-bg: var(--color-panel);
+    --bs-accordion-btn-color: var(--color-texto);
+    --bs-accordion-active-bg: #283b32;
+    --bs-accordion-active-color: var(--color-acento);
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(155, 207, 67, 0.2);
+}
+.preguntas-fans .accordion-button::after {
+    filter: brightness(0) invert(1);
+}

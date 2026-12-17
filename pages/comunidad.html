@@ -562,16 +562,50 @@
 
         </section>
 
+
+        <!-- Acordeón de Bootstrap: aclara el alcance del registro -->
+        <section class="container-fluid preguntas-fans my-4 p-4" aria-labelledby="titulo-preguntas">
+            <h2 id="titulo-preguntas" class="mb-3">Preguntas frecuentes</h2>
+            <div class="accordion" id="preguntasFans">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuestaRegistro" aria-expanded="false" aria-controls="respuestaRegistro">
+                            ¿Cómo completo el registro?
+                        </button>
+                    </h3>
+                    <div id="respuestaRegistro" class="accordion-collapse collapse" data-bs-parent="#preguntasFans">
+                        <div class="accordion-body">Completa los campos obligatorios, selecciona una actividad y presiona Enviar registro.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuestaDatos" aria-expanded="false" aria-controls="respuestaDatos">
+                            ¿Se guardan mis datos?
+                        </button>
+                    </h3>
+                    <div id="respuestaDatos" class="accordion-collapse collapse" data-bs-parent="#preguntasFans">
+                        <div class="accordion-body">Este sitio académico demuestra la validación del formulario. No almacena los datos en una base de datos ni reserva entradas.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- Pie de página -->
     <footer class="pie">
-
         <p>
             <span>Avengers: Doomsday</span>
-            <small>By: Luis David Quintana Wrsua and Jeanpierre Alexander Poma Davila</small>
+            <small>
+                By: Luis David Quintana Wrsua
+                <br>
+                Jeanpierre Alexander Poma Davila
+            </small>
         </p>
-
+        <p class="credito-fondo">
+            Imagen de fondo: (Sánchez &amp; Phillips, 2026).
+            Tipografías: (Google, s. f.).
+        </p>
     </footer>
 
     <!-- Botón volver arriba -->
