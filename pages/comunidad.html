@@ -293,7 +293,7 @@
 
             <h2 id="titulo-formulario">Registro de fans</h2>
 
-            <form action="comunidad.html" method="get">
+            <form id="registro-fans" action="comunidad.html" method="get">
 
                 <fieldset class="formulario-campos">
 
@@ -582,8 +582,21 @@
 
     </a>
 
+    <!-- jQuery antes de sus plugins -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Plugin jQuery Validate -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.20.0/dist/jquery.validate.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.20.0/dist/localization/messages_es.js"></script>
+
+    <!-- Plugin SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript propio: inicializacion de plugins -->
+    <script src="../js/main.js"></script>
 
 </body>
 </html>
