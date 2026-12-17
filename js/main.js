@@ -1,8 +1,7 @@
 
 $(document).ready(function() {
-
+    // Plugin bxSlider: crea el carrusel de equipos y paginas oficiales.
     if ($('.slider-doomsday').length > 0) {
-
         $('.slider-doomsday').bxSlider({
             mode: 'horizontal',
             auto: false,
@@ -12,7 +11,22 @@ $(document).ready(function() {
             adaptiveHeight: true,
             infiniteLoop: true
         });
-
     }
 
+    // Plugin jQuery Validate: valida el formulario de registro de fans.
+    if ($('#registro-fans').length > 0) {
+        $('#registro-fans').validate({
+            submitHandler: function(form) {
+                // Plugin SweetAlert2: muestra una confirmacion visual al enviar.
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Registro completado',
+                    text: 'Tu interés fue registrado correctamente.',
+                    confirmButtonText: 'Aceptar'
+                });
+
+                form.reset();
+            }
+        });
+    }
 });
