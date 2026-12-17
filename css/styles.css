@@ -660,6 +660,14 @@ main:focus-visible {
     backdrop-filter: blur(10px);
 }
 
+.barra-superior .navbar-toggler {
+    border-color: rgba(155, 207, 67, 0.55);
+}
+
+.barra-superior .navbar-toggler-icon {
+    filter: invert(82%) sepia(17%) saturate(0%) brightness(115%);
+}
+
 .marca {
     display: inline-flex;
     align-items: center;
